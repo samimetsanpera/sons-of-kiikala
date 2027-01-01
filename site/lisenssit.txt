@@ -7,7 +7,10 @@ MUUN AINEISTON TEKIJÄT
 - Suojatiet, kaistat, liikennevalot, liikkeiden paikat ja mastot: (c) OpenStreetMap-tekijät, ODbL (https://www.openstreetmap.org/copyright). Näistä johdettu aineisto on saatavilla samalla lisenssillä pyynnöstä.
 - Turuntien talojen värit ja katukalusteet: KartaView, antti72, CC BY-SA 4.0
 - Autojen korit: Mint (mint.gg), CC0, muokattu
-- Moottorien perusääni: Engine Simulator, Ange Yaghi, MIT
+- Auton äänet: CC0-äänitteitä Freesound-palvelusta kokoelman theworker02/car-engine-sound-library kautta. Tekijät mm. Mihacappy (815853), YannSauvin ja muut kokoelman CREDITS.md-tiedostossa nimetyt; muokattu silmukoiksi
+- V8-äänite (Cammed V8): MIT, Copyright (c) 2026 Car Engine Sound Library contributors
+- Iskut, sora ja askeleet: Kenney Impact Sounds, CC0 (www.kenney.nl), muokattu
+- Crossipyörän ja rekan perusääni: Engine Simulator, Ange Yaghi, MIT
 - three.js r147: MIT, (c) 2010-2022 three.js authors
 - Hahmot ja liikkeet: Microsoft Rocketbox Avatar Library, MIT, muokattu
 
