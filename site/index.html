@@ -113,7 +113,8 @@ input[type=range]{width:180px;height:48px;margin:0;touch-action:pan-y;accent-col
 #card .say{background:#07356f;border-radius:4px 14px 14px 14px;padding:10px 13px 7px;margin:0 36px 8px 0;font-weight:700}#card .say.me{background:#fff;color:#0b3f86;border-radius:14px 4px 14px 14px;margin:0 0 8px 36px}
 #card.wide{max-width:520px;padding:16px}#big{display:block;width:100%;height:auto;touch-action:none;border-radius:12px;border:2px solid #fff}
 #lvl{height:44px;border-radius:22px;background:var(--deep);border:2px solid #fff;display:grid;place-items:center}#lvl i{width:32px;height:32px;border-radius:50%;background:var(--yel)}
-#ov{position:absolute;inset:0;background:#07356fb8;display:grid;place-items:center;padding:18px;overflow:auto}
+#ov{position:absolute;inset:0;z-index:12;background:#07356fb8;display:grid;place-items:center;padding:18px;overflow:auto}
+#ov.lataus{background:#0b1016 url(lataus.webp) 50% 70%/cover no-repeat;place-items:end start;padding:24px calc(22px + var(--sar)) calc(54px + var(--sab)) calc(22px + var(--sal))}#ov.lataus:before{content:"";position:absolute;inset:0;background:linear-gradient(#0000 45%,#05080cd9)}#ov.lataus:after{content:"";position:absolute;left:calc(22px + var(--sal));right:calc(22px + var(--sar));bottom:calc(34px + var(--sab));height:4px;border-radius:2px;background:linear-gradient(90deg,#ffd31a,#ffd31a) -40% 0/40% 100% no-repeat #ffffff40;animation:lat 1.3s linear infinite}@keyframes lat{to{background-position:140% 0}}#ov.lataus #card{position:relative;background:none;border:0;padding:0 0 10px;color:#fff;max-width:460px;text-shadow:0 2px 10px #000c}#ov.lataus #card h2{font-size:42px}
 #card{background:var(--blue);border:4px solid #fff;border-radius:18px;padding:22px 20px 20px;width:100%;max-width:360px}
 #card h2{font-size:32px;line-height:1.05;margin:0 0 8px}#card p{margin:0 0 12px}
 #card .st svg{width:44px;height:44px}#card .btns button{min-height:56px;font-size:18px}#card .btns{display:grid;gap:12px;margin-top:16px}
@@ -148,7 +149,7 @@ html.kierto{--sat:env(safe-area-inset-right);--sab:env(safe-area-inset-left);--s
 .vaaka #card:not(.wide) .btns{position:sticky;bottom:calc(-10px - var(--sab));background:var(--blue);padding:8px 0 10px;margin-bottom:-14px;z-index:2}
 @media (max-height:350px) and (orientation:landscape){.vaaka #card{max-width:640px;font-size:15px}.vaaka #card h2{font-size:22px;margin-bottom:6px}#card .say{padding:7px 12px 4px;margin-bottom:5px}.vaaka .town #mapb{width:96px;height:96px}.vaaka .town #street,.vaaka #kk,.vaaka #rk,.vaaka .tp{left:calc(116px + var(--sal))}.vaaka #wheel{width:150px}.vaaka #hud.touch #clock,.vaaka #hud.town.touch #clock{left:calc(168px + var(--sal))}.vaaka .ped,.vaaka .touch .ped{height:112px}.vaaka .touch #brk,.vaaka #brk{height:98px}.vaaka #hv{top:calc(64px + var(--sat))}.vaaka #hl{top:calc(124px + var(--sat))}.vaaka .tnap{min-height:50px}}
 
-.tilat{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;position:sticky;top:-4px;z-index:3;margin:0 -12px;padding:10px 12px 8px;background:var(--blue)}.tilat button{min-height:46px;border-radius:10px;background:#07356f;font-weight:900;font-size:16px;padding-top:4px}.tilat button[aria-pressed=true]{background:#fff;color:#0b3f86}
+.tilat{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;position:sticky;top:-4px;z-index:1;margin:0 -12px;padding:10px 12px 8px;background:var(--blue)}.tilat button{min-height:46px;border-radius:10px;background:#07356f;font-weight:900;font-size:16px;padding-top:4px}.tilat button[aria-pressed=true]{background:#fff;color:#0b3f86}
 #list h2.tilah{margin:8px 0 0;font-size:24px;font-weight:900;line-height:1.1}#list .tilap{margin:3px 0 8px;font-size:15px}
 
 .pc .eipc,.pc .ped,.pc #wheel{display:none!important}
